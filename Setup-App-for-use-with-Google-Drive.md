@@ -57,3 +57,8 @@
 **14.** Next page should generate a “client_id” and a “client_secret”. Copy those value somewhere or download the json file which contains the information. You will need those 2 field updated in the PS4 ezRemote Client application.
 
 ![image](https://user-images.githubusercontent.com/4947747/222136634-4b19ee80-1f52-4f8d-9210-850c8dd57194.png)
+
+**15.** In the ezRemote client app. Go to the settings and update the client_id and secret. And in any of the Sites. Enter "https://drive.google.com" in the Server field and your Google email address in the username.
+
+![image](https://user-images.githubusercontent.com/4947747/222139260-63d14eb9-9fa5-436b-9f9c-7c5a7e9d44cf.png)
+

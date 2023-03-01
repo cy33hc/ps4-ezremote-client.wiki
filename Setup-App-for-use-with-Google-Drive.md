@@ -35,7 +35,7 @@
 
 ![image](https://user-images.githubusercontent.com/4947747/222133666-46f2c21b-77fe-4249-8a81-9b1117b2c9c6.png)
 
-**9.** Back in the page at **step 7**, refresh the list of scopes and you should now have the Drive Apis in the list. Select the scopes related to drive files and then scroll to the bottom of the page and select the “Update” button.
+**9.** Back in the page at **step 6**, refresh the list of scopes and you should now have the Drive Apis in the list. Select the scopes related to drive files and then scroll to the bottom of the page and select the “Update” button.
 
 ![image](https://user-images.githubusercontent.com/4947747/222134026-4eed4473-4ca7-4155-adf3-25986347d2db.png)
 ![image](https://user-images.githubusercontent.com/4947747/222134164-afea3fc5-bc8c-4b95-b23e-1fa6ec24ad3e.png)

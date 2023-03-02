@@ -62,3 +62,8 @@
 
 ![image](https://user-images.githubusercontent.com/4947747/222139260-63d14eb9-9fa5-436b-9f9c-7c5a7e9d44cf.png)
 
+**16.** If everything is setup correctly, you will be taking to the PS4 browser to login to your Drive and grant permission to the application.
+
+![image](https://user-images.githubusercontent.com/4947747/222338127-6939196a-7281-4181-8a2b-afa14b04ae8b.png)
+![image](https://user-images.githubusercontent.com/4947747/222338243-6261b51b-5911-4986-8780-6661251e4417.png)
+

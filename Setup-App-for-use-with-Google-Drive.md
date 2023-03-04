@@ -67,7 +67,7 @@
 ![image](https://user-images.githubusercontent.com/4947747/222338127-6939196a-7281-4181-8a2b-afa14b04ae8b.png)
 ![image](https://user-images.githubusercontent.com/4947747/222338370-e6337158-b652-402b-a5c4-babfef5ef6bd.png)
 
-**17.** For this warning screen it is safe to continue, reason is that I'm running an internal https server that is using a self signed certificated and not a public signing certificate. Also the https server is bound to the localhost or "127.0.0.1" IP which is only accessible from within the PS4 only. It can't be reached even from your PC/laptop in the same network. This is required so that ezRemote Client is able to receive the "Authentication Token" sent by Google.
+**17.** For this warning screen it is safe to continue, reason is that I'm running an internal https server that is using a self signed certificated and not a public signing certificate. Also the https server is bound to the localhost or "127.0.0.1" IP which is only accessible from within the PS4 only. It can't be reached even from your PC/laptop in the same network. **This is required so that ezRemote Client is able to receive the "Authentication Token" sent by Google**.
 ![image](https://user-images.githubusercontent.com/4947747/222880705-81d208d9-dfc8-4f2d-808c-9cc434c24f3b.png)
 **18.** If successfully logged in, you should see the following screen with the message **"Login Success. You may close the browser and return to the application"**
 ![image](https://user-images.githubusercontent.com/4947747/222880841-8be40261-bd87-43e8-b966-72cc218672f1.png)

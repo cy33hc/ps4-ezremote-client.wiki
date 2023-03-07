@@ -14,7 +14,7 @@
 
 ![image](https://user-images.githubusercontent.com/4947747/222131572-daaa8ca7-aa14-4e1c-9e16-48548e0b94f2.png)
 
-**4.** On the next screen, You just need to fillout the **“App Name”, “User support email”** and **“Developer contact email”**. For “App Name” use “ezremote-client” and your personal email for both email address fields.
+**4.** On the next screen, You just need to fill out the **“App Name”, “User support email”** and **“Developer contact email”**. For “App Name” use “ezremote-client” and your personal email for both email address fields.
 
 ![image](https://user-images.githubusercontent.com/4947747/222132454-b0ad456d-db6c-4ca9-aebe-ecc62ae96a60.png)
 ![image](https://user-images.githubusercontent.com/4947747/222132616-7c7b566f-ae13-4979-a580-f94abda34892.png)
@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/4947747/222132918-6bcdeb0d-511b-40c3-9e54-19adb18a98d9.png)
 
-**6.** In the popup dialog, Note that in the List of scopes, then isn’t any option for **“Google Drive Api”**. If you don’t have those options, select the **“Google API Library”** Link at the top of the page. This will take you to a separate page.
+**6.** In the popup dialog, Note that in the List of scopes, there isn’t any option for **“Google Drive Api”**. If you don’t have those options, select the **“Google API Library”** Link at the top of the page. This will take you to a separate page.
 
 ![image](https://user-images.githubusercontent.com/4947747/222133219-ece43048-60a1-472f-bfea-1f078e5785f1.png)
 
@@ -67,7 +67,7 @@
 ![image](https://user-images.githubusercontent.com/4947747/222338127-6939196a-7281-4181-8a2b-afa14b04ae8b.png)
 ![image](https://user-images.githubusercontent.com/4947747/222338370-e6337158-b652-402b-a5c4-babfef5ef6bd.png)
 
-**17.** For this warning screen it is safe to continue, reason is that I'm running an internal https server that is using a self signed certificated and not a public signing certificate. Also the https server is bound to the localhost or "127.0.0.1" IP which is only accessible from within the PS4 only. It can't be reached even from your PC/laptop in the same network. **This is required so that ezRemote Client is able to receive the "Authentication Token" sent by Google**.
+**17.** For this warning screen it is safe to continue, reason is that I'm running an internal https server that is using a self signed certificate and not a public signing certificate. Also the https server is bound to the localhost or "127.0.0.1" IP which is only accessible from within the PS4 only. It can't be reached even from your PC/laptop in the same network. **This is required so that ezRemote Client is able to receive the "Authentication Token" sent by Google**.
 ![image](https://user-images.githubusercontent.com/4947747/222880705-81d208d9-dfc8-4f2d-808c-9cc434c24f3b.png)
 **18.** If successfully logged in, you should see the following screen with the message **"Login Success. You may close the browser and return to the application"**
 ![image](https://user-images.githubusercontent.com/4947747/222881088-62b62f9b-29db-409f-a1bf-d1da6d1a46d7.png)
